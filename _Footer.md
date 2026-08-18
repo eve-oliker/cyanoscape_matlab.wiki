@@ -1,0 +1,1 @@
+For more information, visit [README_ BioSCape Matlab scripts and notes.docx](https://github.com/user-attachments/files/31198578/README_.BioSCape.Matlab.scripts.and.notes.docx)
