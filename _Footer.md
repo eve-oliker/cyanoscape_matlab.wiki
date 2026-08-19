@@ -1,1 +1,1 @@
-For more information, visit [README_ BioSCape Matlab scripts and notes.docx](https://github.com/user-attachments/files/31198578/README_.BioSCape.Matlab.scripts.and.notes.docx)
+For more information, visit  https://docs.google.com/document/d/1_3koZInglCrY-6xyRqLDOWjNX8oAExrtmC8XpCKLm3w/edit?usp=sharing
